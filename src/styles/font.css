@@ -1,0 +1,10 @@
+@font-face {
+  font-family: "FallingSky";
+  src: url("../assets/fonts/FallingSkyMed.otf") format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+.font-falling-sky{
+  font-family: "FallingSky",sans-serif;
+}
