@@ -5,6 +5,48 @@
   font-style: normal;
 }
 
+@font-face {
+  font-family: "ChiliPepper";
+  src: url("../assets/fonts/chilispepper.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "KM";
+  src: url("../assets//fonts/KmStandardTT-Bold.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Offician";
+  src: url("../assets/fonts/officina-serif-itc-book-italic-5870379aecc36.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "HorseLand";
+  src: url("../assets/fonts/WtfHorselandDemo-4n3y6.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  
+}
+
 .font-falling-sky{
   font-family: "FallingSky",sans-serif;
+}
+
+.font-chili-pepper{
+  font-family: "ChiliPepper",sans-serif;
+}
+.font-km{
+  font-family:"KM",sans-serif;
+}
+
+.font-offician{
+  font-family:"Offician",sans-serif;
+}
+.font-horseland{
+  font-family:"HorseLand",sans-serif;
 }
