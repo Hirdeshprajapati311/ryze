@@ -1,5 +1,5 @@
 import IntroSection from '@/components/IntroSection'
-import PromoGallery from '@/components/PromoGallery'
+import WallOfLove from '@/components/WallOfLove'
 import { createFileRoute } from '@tanstack/react-router'
 
 export const Route = createFileRoute('/')({
@@ -10,7 +10,7 @@ function App() {
   return (
     <>
       <IntroSection />
-      <PromoGallery/>
+      <WallOfLove/>
     </>
   )
 }

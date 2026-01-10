@@ -1,6 +1,8 @@
 import { Linkedin } from "lucide-react"
-import Frame from "./ScreenFrame.tsx/Frame"
-import Screen1 from "./ScreenFrame.tsx/Screen1"
+import Frame from "./ScreenFrame/Frame"
+import Screen1 from "./ScreenFrame/Screen1"
+import Screen2 from "./ScreenFrame/Screen2"
+import Screen3 from "./ScreenFrame/Screen3"
 
 
 const IntroSection = () => {
@@ -40,8 +42,36 @@ const IntroSection = () => {
       </div>
 
 
-      <Frame title={"Keyword Optimization"} screen={<Screen1/>} />
-      
+      <div className=" w-full
+    grid grid-cols-1 gap-2 justify-center items-center
+    sm:grid-cols-2 md:grid-cols-3
+    lg:flex lg:items-end lg:justify-center
+    lg:gap-x-[clamp(8px,2vw,20px)]">
+        <div className="lg:-translate-y-[clamp(40px,8vw,120px)] lg:scale-[0.92]">
+          <Frame title="Keyword Optimization" screen={<Screen1 />} />
+        </div>
+
+        <div className="lg:translate-y-[clamp(10px,2vw,30px)] lg:scale-[0.96]">
+          <Frame title="Creative Generation" screen={<Screen2 />} />
+        </div>
+
+        <div className="lg:z-10 lg:scale-100">
+          <Frame title="Creative Analysis" screen={<Screen3 />} />
+        </div>
+
+        <div className="lg:translate-y-[clamp(5px,1vw,15px)] lg:scale-[0.96]">
+          <Frame title="Account Audit" screen={<Screen1 />} />
+        </div>
+
+        <div className="lg:-translate-y-[clamp(40px,8vw,110px)] lg:scale-[0.92]">
+          <Frame title="Budget Reallocation" screen={<Screen2 />} />
+        </div>
+      </div>
+
+
+      <Partners />
+
+
     </div>
   )
 }
@@ -49,4 +79,27 @@ const IntroSection = () => {
 export default IntroSection
 
 
+const Partners = () => {
+  return (
+    <div className="relative w-full h-[25vh] mt-10 border-t flex justify-center items-center border-gray-200 overflow-hidden">
+
+      <div
+        className="
+          flex items-center gap-[clamp(60px,8vw,160px)]
+          animate-partners
+          w-max
+        "
+      >
+        {[...Array(2)].flatMap((_, repeatIndex) =>
+          [...Array(10)].map((_, i) => (
+            <div key={`${repeatIndex}-${i}`} className="flex-shrink-0">
+              <Linkedin className="bg-gray-500 text-white rounded aspect-square h-12 w-12 md:h-14 md:w-14 lg:h-16 lg:w-16" />
+            </div>
+          ))
+        )}
+      </div>
+
+    </div>
+  );
+};
 

@@ -1,5 +1,6 @@
 @import "tailwindcss";
 
+
 body {
   @apply m-0;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI","Inter", "Roboto", "Oxygen",
@@ -12,4 +13,20 @@ body {
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
     monospace;
+}
+
+
+@layer utilities {
+  @keyframes partners-marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-20%);
+    }
+  }
+
+  .animate-partners {
+    animation: partners-marquee 25s linear infinite;
+  }
 }
